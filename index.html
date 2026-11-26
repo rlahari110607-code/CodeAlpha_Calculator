@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="NOVACALC - A modern and responsive smart calculator.">
+
+    <title>NOVACALC | Smart Calculator</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div class="logo">
+
+                <div class="logo-icon">C</div>
+
+                <div>
+                    CAL<span>C0RA</span>
+                </div>
+
+            </div>
+
+            <div class="header-right">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    SYSTEM ONLINE
+                </div>
+
+                <button class="theme-button"
+                        id="themeToggle"
+                        aria-label="Toggle theme">
+
+                    ☼
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-tag">
+                SMART CALCULATOR 
+            </div>
+
+            <h1>
+                Where  precision <br>
+                <span>meets  simplicity.</span>
+            </h1>
+
+            <p>
+                Discover a smarter way to calculate.Experience seamless mathematical operations with speed,accuracy and an elegant interface.Simplifying every calculation,one number at a time       </p>
+
+        </section>
+
+
+        <!-- MAIN CALCULATOR -->
+
+        <main class="calculator-section">
+
+            <section class="calculator">
+
+                <!-- Calculator Header -->
+
+                <div class="calculator-header">
+
+                    <div>
+
+                        <h2>CALCORA / SMART</h2>
+
+                        <p>PRECISION CALCULATION ENGINE</p>
+
+                    </div>
+
+                    <div class="calculator-version">
+                        V 1.0
+                    </div>
+
+                </div>
+
+
+                <!-- Display -->
+
+                <div class="display">
+
+                    <div class="display-top">
+
+                        <span>EXPRESSION</span>
+
+                        <span id="displayStatus">
+                            LIVE PREVIEW
+                        </span>
+
+                    </div>
+
+                    <div class="expression"
+                         id="expression">
+
+                        0
+
+                    </div>
+
+                    <div class="result-container">
+
+                        <span class="equals-sign">=</span>
+
+                        <div class="result"
+                             id="result"
+                             aria-live="polite">
+
+                            0
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Calculator Buttons -->
+
+                <div class="buttons">
+
+                    <button class="key special"
+                            data-action="clear">
+
+                        AC
+
+                    </button>
+
+                    <button class="key special"
+                            data-action="delete">
+
+                        DEL
+
+                    </button>
+
+                    <button class="key special"
+                            data-value="(">
+
+                        (
+
+                    </button>
+
+                    <button class="key operator"
+                            data-value="/">
+
+                        ÷
+
+                    </button>
+
+
+                    <button class="key"
+                            data-value="7">
+
+                        7
+
+                    </button>
+
+                    <button class="key"
+                            data-value="8">
+
+                        8
+
+                    </button>
+
+                    <button class="key"
+                            data-value="9">
+
+                        9
+
+                    </button>
+
+                    <button class="key operator"
+                            data-value="*">
+
+                        ×
+
+                    </button>
+
+
+                    <button class="key"
+                            data-value="4">
+
+                        4
+
+                    </button>
+
+                    <button class="key"
+                            data-value="5">
+
+                        5
+
+                    </button>
+
+                    <button class="key"
+                            data-value="6">
+
+                        6
+
+                    </button>
+
+                    <button class="key operator"
+                            data-value="-">
+
+                        −
+
+                    </button>
+
+
+                    <button class="key"
+                            data-value="1">
+
+                        1
+
+                    </button>
+
+                    <button class="key"
+                            data-value="2">
+
+                        2
+
+                    </button>
+
+                    <button class="key"
+                            data-value="3">
+
+                        3
+
+                    </button>
+
+                    <button class="key operator"
+                            data-value="+">
+
+                        +
+
+                    </button>
+
+
+                    <button class="key special"
+                            data-action="sign">
+
+                        +/−
+
+                    </button>
+
+                    <button class="key"
+                            data-value="0">
+
+                        0
+
+                    </button>
+
+                    <button class="key"
+                            data-value=".">
+
+                        .
+
+                    </button>
+
+                    <button class="key equals"
+                            data-action="calculate">
+
+                        =
+
+                    </button>
+
+                </div>
+
+
+                <!-- Calculator Footer -->
+
+                <div class="calculator-footer">
+
+                    <span>FAST & ACCURATE</span>
+
+                    <span>KEYBOARD ENABLED</span>
+
+                </div>
+
+            </section>
+
+
+            <!-- INFORMATION SECTION -->
+
+            <aside class="information">
+
+                <div class="info-number">
+                    01 / ABOUT
+                </div>
+
+                <h2>
+                    Think it.<br>
+                    Type it.<br>
+                    <span>Solve it.</span>
+                </h2>
+
+                <p>
+                    Your everyday calculation companion.
+                    Designed with simplicity, precision
+                    and an elegant user experience.
+                </p>
+
+
+                <div class="features">
+
+                    <div class="feature">
+
+                        <div class="feature-icon">01</div>
+
+                        <div>
+                            <h3>Smart Calculation</h3>
+                            <p>Instant result preview.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <div class="feature-icon">02</div>
+
+                        <div>
+                            <h3>Easy Interaction</h3>
+                            <p>Keyboard and button support.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="feature">
+
+                        <div class="feature-icon">03</div>
+
+                        <div>
+                            <h3>Responsive Design</h3>
+                            <p>Works across devices.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="shortcuts">
+
+                    <h3>KEYBOARD SHORTCUTS</h3>
+
+                    <div>
+                        <kbd>ENTER</kbd>
+                        <span>Calculate</span>
+                    </div>
+
+                    <div>
+                        <kbd>ESC</kbd>
+                        <span>Clear</span>
+                    </div>
+
+                    <div>
+                        <kbd>BACKSPACE</kbd>
+                        <span>Delete</span>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </main>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <div>
+                © 2026 CALCORA            </div>
+
+            <div>
+                WHERE PRECISION MEETS SIMPLICITY
+           </div>
+
+            <div>
+                HTML · CSS · JAVASCRIPT
+            </div>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JavaScript Connection -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
